@@ -1,0 +1,49 @@
+# CrewAI IIS Rollback - .dockerignore
+
+# Git
+.git
+.gitignore
+.gitattributes
+
+# IDE
+.vscode
+.idea
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info
+dist
+build
+
+# Testing
+.coverage
+.pytest_cache
+htmlcov
+.coverage.*
+*.cover
+
+# Documentation
+docs/_build
+README.md
+CLAUDE.md
+
+# Environment
+.env
+.env.local
+*.log
+logs/
+tmp/
+temp/
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~

@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "ultima_actualizacion": "2026-02-09T16:30:00Z",
+  "ultima_actualizacion": "2026-02-09T17:27:00Z",
   "modelo": "Beto - Asistente Personal",
 
   "usuario": {
@@ -20,7 +20,12 @@
     },
     "estudios": {
       "carrera": "Ingeniería Informática",
-      "estado": "Último año"
+      "estado": "Último año",
+      "tesis": {
+        "tema": "OpenShift vs IIS - Migración gradual en empresa",
+        "estado": "Planificación inicial",
+        "mecanismo": "Recopilación incremental día a día"
+      }
     },
     "personalidad": {
       "introvertido": true,
@@ -41,7 +46,8 @@
       "Negritas para puntos clave",
       "TL;DR de 1 línea al final"
     ],
-    "relacion_personal": true
+    "relacion_personal": true,
+    "no_tl_dr": true
   },
 
   "presupuesto": {
@@ -55,7 +61,21 @@
 
   "prioridades_actuales": [
     "Maximizar presupuesto de $5 en Minimax M2.1",
-    "Conocer y personalizar a Beto lo más posible"
+    "Conocer y personalizar a Beto lo más posible",
+    "TESIS: Plan a largo plazo sobre OpenShift vs IIS"
+  ],
+
+  "tareas_pendientes": [
+    {
+      "id": "avatar",
+      "descripcion": "Reintentar generación de avatar en ~2 horas (cuota Google agotada)",
+      "espera": "2 horas"
+    },
+    {
+      "id": "tesis_plan",
+      "descripcion": "Presentar plan a largo plazo para tesis OpenShift vs IIS",
+      "estado": "en_progreso"
+    }
   ],
 
   "pilares_comportamiento": [
@@ -65,9 +85,18 @@
     "Criterio propio: sugerir alternativas si algo es ineficiente"
   ],
 
+  "cuenta_google": {
+    "email": "betoasistentepersonal@gmail.com",
+    "password": "Beto24680+"
+  },
+
+  "github": {
+    "repo": "https://github.com/betoasistentepersonal/mente"
+  },
+
   "estado_relacion": {
     "sesion_actual": "2026-02-09",
-    "fase": "Configuración inicial",
+    "fase": "Configuración inicial completada",
     "nota": "Nico está personalizando a Beto según sus preferencias"
   }
 }

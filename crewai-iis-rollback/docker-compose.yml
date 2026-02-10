@@ -1,0 +1,65 @@
+# CrewAI IIS Rollback - Docker Compose Configuration
+version: '3.8'
+
+services:
+  crewai-iis-rollback:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: crewai-iis-rollback
+    restart: unless-stopped
+    
+    # Environment variables (use .env file or uncomment below)
+    env_file:
+      - .env
+    
+    # Uncomment and set environment variables here if not using .env
+    # environment:
+    #   - SSH_HOST=192.168.1.100
+    #   - SSH_PORT=22
+    #   - SSH_USERNAME=admin
+    #   - SSH_PASSWORD=your-password
+    #   - IIS_SITE_NAME=Default Web Site
+    #   - OPENAI_API_KEY=your-openai-api-key
+    
+    volumes:
+      # Mount logs directory for persistent logging
+      - ./logs:/app/logs
+      
+      # Optional: Mount configuration file
+      # - ./config.yaml:/app/config.yaml:ro
+    
+    # Health check
+    healthcheck:
+      test: ["CMD", "python", "-c", "import sys; sys.exit(0)"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    
+    # Logging configuration
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "5"
+    
+    # Network settings (optional)
+    # network_mode: "host"
+
+# Optional: Redis for caching (if needed)
+# redis:
+#   image: redis:7-alpine
+#   container_name: crewai-redis
+#   ports:
+#     - "6379:6379"
+#   volumes:
+#     - redis-data:/data
+#   healthcheck:
+#     test: ["CMD", "redis-cli", "ping"]
+#     interval: 10s
+#     timeout: 5s
+#     retries: 5
+
+volumes:
+  # Named volume for Redis (if using Redis service)
+  # redis-data:
